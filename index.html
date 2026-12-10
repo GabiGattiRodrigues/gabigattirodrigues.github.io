@@ -306,6 +306,37 @@
   .foot a.mail:hover{color:var(--cyan)}
   .foot .mono{font-size:.7rem;color:var(--muted);line-height:1.9}
 
+  /* ---------- home: comece por aqui, como eu trabalho, depoimentos ---------- */
+  .home-sec{margin-top:clamp(3.2rem,8vw,5rem)}
+  .home-sec .sub{color:#A9BDE2;font-size:.95rem;margin:.1rem 0 0;max-width:62ch}
+  .trilhas{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:1rem}
+  .trilha{display:flex;flex-direction:column;gap:.7rem;padding:1.15rem 1.15rem 1.2rem}
+  .trilha h3{font-size:1.08rem;color:var(--ink)}
+  .trilha .t-for{margin:0;font-size:.84rem;color:var(--muted);line-height:1.5}
+  .t-proj{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+  .t-proj a{display:flex;flex-direction:column;gap:.05rem;text-decoration:none;padding:.45rem .6rem;border:1px solid var(--line-soft);border-radius:6px;background:#0A152C;transition:border-color .15s}
+  .t-proj a:hover{border-color:var(--cyan)}
+  .t-proj b{font-family:var(--font-d);font-weight:600;font-size:.95rem;color:var(--cyan)}
+  .t-proj span{font-size:.78rem;color:#A9BDE2;line-height:1.4}
+  .trilha .btn{margin-top:auto;align-self:flex-start;font-size:.74rem;padding:.5rem .8rem}
+  .trilha-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1rem;margin:0 0 1.15rem;padding:.75rem 1rem;border:1px solid var(--cyan);border-radius:8px;background:rgba(18,48,90,.45);font-size:.9rem;color:#C7D6F2}
+  .trilha-bar b{color:var(--ink);font-weight:600}
+  .trilha-bar .btn{font-size:.72rem;padding:.42rem .7rem}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+  .step .n{font-family:var(--font-m);font-size:.72rem;color:var(--blue);letter-spacing:.1em}
+  .step h3{font-size:1.02rem;margin-top:.3rem}
+  .step p{font-size:.9rem;color:#BFD0EE;margin-top:.45rem}
+  .ia-note{margin-top:1rem;padding:1rem 1.15rem;border:1px solid var(--line-soft);border-left:2px solid var(--pop);border-radius:0 8px 8px 0;background:rgba(255,92,168,.05)}
+  .ia-note .label::before{color:var(--pop)}
+  .ia-note p{margin:.35rem 0 0;font-size:.93rem;color:#C7D6F2;max-width:80ch}
+  .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+  .quote{margin:0;display:flex;flex-direction:column;gap:.9rem}
+  .quote blockquote{margin:0;font-size:.95rem;line-height:1.6;color:#D5E2F8;position:relative;padding-top:1.4rem}
+  .quote blockquote::before{content:"\201C";position:absolute;top:-.6rem;left:-.1rem;font-family:var(--font-d);font-size:2.6rem;color:var(--cyan);line-height:1}
+  .quote figcaption{margin-top:auto;font-size:.82rem;color:var(--muted);line-height:1.5;border-top:1px solid var(--line-soft);padding-top:.7rem}
+  .quote figcaption b{display:block;font-family:var(--font-d);font-weight:600;font-size:.95rem;color:var(--ink)}
+  .quotes-foot{margin:.9rem 0 0;font-family:var(--font-m);font-size:.72rem;color:var(--muted)}
+
   @media (prefers-reduced-motion: reduce){
     *{animation:none!important;transition:none!important}
     html{scroll-behavior:auto}
@@ -374,6 +405,101 @@
           <span data-pt="Estatística · USP" data-en="Statistics · USP">Estatística · USP</span>
         </div>
       </div>
+    </div>
+
+    <!-- comece por aqui -->
+    <div class="home-sec" id="comece">
+      <div class="sec-head">
+        <span class="label" data-pt="Comece por aqui" data-en="Start here">Comece por aqui</span>
+        <h2 data-pt="Qual vaga você está preenchendo?" data-en="Which role are you hiring for?">Qual vaga você está preenchendo?</h2>
+        <p class="sub" data-pt="São muitos projetos. Separei os 3 que mais conversam com cada tipo de vaga." data-en="There are a lot of projects. I picked the 3 that best match each kind of role.">São muitos projetos. Separei os 3 que mais conversam com cada tipo de vaga.</p>
+        <div class="rule"></div>
+      </div>
+      <div class="trilhas">
+      <div class="card trilha">
+        <h3 data-pt="CRM &amp; Retenção" data-en="CRM &amp; Retention">CRM &amp; Retenção</h3>
+        <p class="t-for" data-pt="Para vagas de CRM, retenção e lifecycle." data-en="For CRM, retention and lifecycle roles.">Para vagas de CRM, retenção e lifecycle.</p>
+        <ul class="t-proj"><li><a href="#iris" data-open="iris"><b>Íris</b><span data-pt="Quando mandar, por qual canal e se funcionou" data-en="When to send, on which channel and whether it worked">Quando mandar, por qual canal e se funcionou</span></a></li><li><a href="#penelope" data-open="penelope"><b>Penélope</b><span data-pt="Quem não vai renovar, meses antes" data-en="Who won't renew, months ahead">Quem não vai renovar, meses antes</span></a></li><li><a href="#hidra" data-open="hidra"><b>Hidra</b><span data-pt="Segmentação RFV e como falar com cada grupo" data-en="RFV segmentation and how to talk to each group">Segmentação RFV e como falar com cada grupo</span></a></li></ul>
+        <a class="btn ghost" href="#trilha-crm" data-trilha="crm" data-ids="iris hidra penelope" data-name-pt="CRM &amp; Retenção" data-name-en="CRM &amp; Retention" data-pt="Ver só esses 3 →" data-en="See just these 3 →">Ver só esses 3 →</a>
+      </div>
+      <div class="card trilha">
+        <h3 data-pt="Ciência de dados &amp; modelagem" data-en="Data science &amp; modeling">Ciência de dados &amp; modelagem</h3>
+        <p class="t-for" data-pt="Para vagas de cientista de dados e modelagem estatística." data-en="For data scientist and statistical modeling roles.">Para vagas de cientista de dados e modelagem estatística.</p>
+        <ul class="t-proj"><li><a href="#cassandra" data-open="cassandra"><b>Cassandra</b><span data-pt="Quanto cada safra de clientes vai valer" data-en="How much each customer cohort will be worth">Quanto cada safra de clientes vai valer</span></a></li><li><a href="#moiras" data-open="moiras"><b>Moiras</b><span data-pt="Como escolher entre modelos com uma regra, não no olho" data-en="Choosing between models by rule, not by eye">Como escolher entre modelos com uma regra, não no olho</span></a></li><li><a href="#prisma" data-open="prisma"><b>Prisma</b><span data-pt="MMM: quanto de cada resultado vem de cada canal" data-en="MMM: how much of each result comes from each channel">MMM: quanto de cada resultado vem de cada canal</span></a></li></ul>
+        <a class="btn ghost" href="#trilha-ds" data-trilha="ds" data-ids="cassandra moiras prisma" data-name-pt="Ciência de dados &amp; modelagem" data-name-en="Data science &amp; modeling" data-pt="Ver só esses 3 →" data-en="See just these 3 →">Ver só esses 3 →</a>
+      </div>
+      <div class="card trilha">
+        <h3 data-pt="Marketing, mídia &amp; experimentação" data-en="Marketing, media &amp; experimentation">Marketing, mídia &amp; experimentação</h3>
+        <p class="t-for" data-pt="Para vagas de marketing analytics, growth e mensuração." data-en="For marketing analytics, growth and measurement roles.">Para vagas de marketing analytics, growth e mensuração.</p>
+        <ul class="t-proj"><li><a href="#multiverso" data-open="multiverso"><b>Multiverso</b><span data-pt="A TV traz conta nova que não viria de outro jeito?" data-en="Does TV bring accounts that wouldn't come otherwise?">A TV traz conta nova que não viria de outro jeito?</span></a></li><li><a href="#icaro" data-open="icaro"><b>Ícaro</b><span data-pt="O próximo real de verba ainda traz cliente?" data-en="Does the next real of budget still bring customers?">O próximo real de verba ainda traz cliente?</span></a></li><li><a href="#michelangelo" data-open="michelangelo"><b>Michelangelo</b><span data-pt="Leitura bayesiana de teste A/B: sobe ou não sobe?" data-en="Bayesian A/B readout: ship it or not?">Leitura bayesiana de teste A/B: sobe ou não sobe?</span></a></li></ul>
+        <a class="btn ghost" href="#trilha-mkt" data-trilha="mkt" data-ids="multiverso icaro michelangelo" data-name-pt="Marketing, mídia &amp; experimentação" data-name-en="Marketing, media &amp; experimentation" data-pt="Ver só esses 3 →" data-en="See just these 3 →">Ver só esses 3 →</a>
+      </div>
+      <div class="card trilha">
+        <h3 data-pt="Estratégia, operações &amp; analytics" data-en="Strategy, operations &amp; analytics">Estratégia, operações &amp; analytics</h3>
+        <p class="t-for" data-pt="Para vagas de business analytics, strategy &amp; ops e planejamento." data-en="For business analytics, strategy &amp; ops and planning roles.">Para vagas de business analytics, strategy &amp; ops e planejamento.</p>
+        <ul class="t-proj"><li><a href="#dashboard-inteligente" data-open="dashboard-inteligente"><b>Dashboard Inteligente</b><span data-pt="Perguntas de negócio respondidas por agentes de IA" data-en="Business questions answered by AI agents">Perguntas de negócio respondidas por agentes de IA</span></a></li><li><a href="#janus" data-open="janus"><b>Janus</b><span data-pt="O plano do ano continua de pé?" data-en="Is the year's plan still standing?">O plano do ano continua de pé?</span></a></li><li><a href="#horas" data-open="horas"><b>Horas</b><span data-pt="Prazo de entrega: nem curto demais, nem longo demais" data-en="Delivery promise: not too short, not too long">Prazo de entrega: nem curto demais, nem longo demais</span></a></li></ul>
+        <a class="btn ghost" href="#trilha-ops" data-trilha="ops" data-ids="dashboard-inteligente janus horas" data-name-pt="Estratégia, operações &amp; analytics" data-name-en="Strategy, operations &amp; analytics" data-pt="Ver só esses 3 →" data-en="See just these 3 →">Ver só esses 3 →</a>
+      </div>
+      </div>
+    </div>
+
+    <!-- como eu trabalho -->
+    <div class="home-sec" id="como-trabalho">
+      <div class="sec-head">
+        <span class="label" data-pt="Como eu trabalho" data-en="How I work">Como eu trabalho</span>
+        <h2 data-pt="Do problema à decisão" data-en="From problem to decision">Do problema à decisão</h2>
+        <div class="rule"></div>
+      </div>
+      <div class="steps">
+      <div class="card step">
+        <span class="n">01</span>
+        <h3 data-pt="Começo pela decisão" data-en="Start with the decision">Começo pela decisão</h3>
+        <p data-pt="Antes de abrir o SQL, pergunto qual decisão a análise vai apoiar e o que muda se a resposta for A ou B." data-en="Before opening SQL, I ask which decision the analysis supports and what changes if the answer is A or B.">Antes de abrir o SQL, pergunto qual decisão a análise vai apoiar e o que muda se a resposta for A ou B.</p>
+      </div>
+      <div class="card step">
+        <span class="n">02</span>
+        <h3 data-pt="Escolho o método que responde" data-en="Pick the method that answers">Escolho o método que responde</h3>
+        <p data-pt="Rigor estatístico por trás, mas a técnica serve à pergunta. Se um método simples resolve, fico com ele." data-en="Statistical rigor underneath, but the technique serves the question. If a simple method does the job, I stick with it.">Rigor estatístico por trás, mas a técnica serve à pergunta. Se um método simples resolve, fico com ele.</p>
+      </div>
+      <div class="card step">
+        <span class="n">03</span>
+        <h3 data-pt="Valido antes de mostrar" data-en="Validate before showing">Valido antes de mostrar</h3>
+        <p data-pt="Backtest, grupo controle, checagem de base. Número que não bate trava a reunião." data-en="Backtests, control groups, data checks. A number that doesn't match stalls the meeting.">Backtest, grupo controle, checagem de base. Número que não bate trava a reunião.</p>
+      </div>
+      <div class="card step">
+        <span class="n">04</span>
+        <h3 data-pt="Entrego mastigado" data-en="Hand it over ready to use">Entrego mastigado</h3>
+        <p data-pt="Recomendação clara, na língua do negócio, dizendo o que a gente sabe e o que ainda não sabe." data-en="A clear recommendation in business language, saying what we know and what we don't know yet.">Recomendação clara, na língua do negócio, dizendo o que a gente sabe e o que ainda não sabe.</p>
+      </div>
+      </div>
+      <div class="ia-note">
+        <span class="label" data-pt="E a IA?" data-en="And AI?">E a IA?</span>
+        <p data-pt="Uso IA todo dia. Quando já domino a técnica, ela agiliza o operacional e eu invisto o tempo no raciocínio e nos insights. Quando não domino, uso pra estudar: artigos, implementação, parâmetros. Nunca deixo a IA fazer o trabalho sozinha: eu especifico, reviso e valido tudo. Os projetos deste portfólio foram construídos assim." data-en="I use AI every day. When I already master a technique, it speeds up the operational part and I spend the time on reasoning and insights. When I don't, I use it to study: papers, implementation, parameters. I never let AI do the work alone: I specify, review and validate everything. The projects in this portfolio were built that way.">Uso IA todo dia. Quando já domino a técnica, ela agiliza o operacional e eu invisto o tempo no raciocínio e nos insights. Quando não domino, uso pra estudar: artigos, implementação, parâmetros. Nunca deixo a IA fazer o trabalho sozinha: eu especifico, reviso e valido tudo. Os projetos deste portfólio foram construídos assim.</p>
+      </div>
+    </div>
+
+    <!-- depoimentos -->
+    <div class="home-sec" id="depoimentos">
+      <div class="sec-head">
+        <span class="label" data-pt="Quem trabalhou comigo" data-en="People I worked with">Quem trabalhou comigo</span>
+        <h2 data-pt="O que dizem" data-en="What they say">O que dizem</h2>
+        <div class="rule"></div>
+      </div>
+      <div class="quotes">
+      <figure class="card quote">
+        <blockquote data-pt="Ela sempre teve um ótimo feeling para sentir como demonstrar tendências e acontecimentos baseados em dados para a área de negócios de uma forma simples, com tato para não assustar as áreas de negócio com termos técnicos estranhos." data-en="She always had a great feel for showing data-driven trends and events to the business side in a simple way, with the tact not to scare business teams with strange technical terms.">Ela sempre teve um ótimo feeling para sentir como demonstrar tendências e acontecimentos baseados em dados para a área de negócios de uma forma simples, com tato para não assustar as áreas de negócio com termos técnicos estranhos.</blockquote>
+        <figcaption><b>Fernando Delago</b><span data-pt="Trabalhamos juntos num projeto de dados e modelos estatísticos na Pefisa · hoje Senior Data Engineer na Act Digital" data-en="We worked together on a data and statistical modeling project at Pefisa · now Senior Data Engineer at Act Digital">Trabalhamos juntos num projeto de dados e modelos estatísticos na Pefisa · hoje Senior Data Engineer na Act Digital</span></figcaption>
+      </figure>
+      <figure class="card quote">
+        <blockquote data-pt="A Gabriela possui uma paixão genuína por ensinar e uma habilidade única de extrair e compartilhar insights poderosos para o negócio." data-en="Gabriela has a genuine passion for teaching and a unique ability to extract and share powerful insights for the business.">A Gabriela possui uma paixão genuína por ensinar e uma habilidade única de extrair e compartilhar insights poderosos para o negócio.</blockquote>
+        <figcaption><b>Carolina Calvi</b><span data-pt="Trabalhamos no mesmo time na Petlove · hoje Analytics Engineer" data-en="We worked on the same team at Petlove · now Analytics Engineer">Trabalhamos no mesmo time na Petlove · hoje Analytics Engineer</span></figcaption>
+      </figure>
+      <figure class="card quote">
+        <blockquote data-pt="(...) encontra problemas e propõe soluções; possui sentimento de dono e por isso se importa com o valor de suas entregas (...)" data-en="(...) she finds problems and proposes solutions; she has a sense of ownership and therefore cares about the value of what she delivers (...)">(...) encontra problemas e propõe soluções; possui sentimento de dono e por isso se importa com o valor de suas entregas (...)</blockquote>
+        <figcaption><b>Mateus Campos</b><span data-pt="Trabalhamos no mesmo time na MaxMilhas por 1 ano" data-en="We worked on the same team at MaxMilhas for a year">Trabalhamos no mesmo time na MaxMilhas por 1 ano</span></figcaption>
+      </figure>
+      </div>
+      <p class="quotes-foot"><span data-pt="Trechos de recomendações públicas no LinkedIn." data-en="Excerpts from public LinkedIn recommendations, freely translated from Portuguese.">Trechos de recomendações públicas no LinkedIn.</span> <a href="https://www.linkedin.com/in/gabriela-gatti-rodrigues/details/recommendations/" target="_blank" rel="noopener" data-pt="Ver todas no LinkedIn ↗" data-en="See all on LinkedIn ↗">Ver todas no LinkedIn ↗</a></p>
     </div>
   </section>
 
@@ -651,6 +777,10 @@
 
     <div class="filters" role="group" aria-label="Filtrar por área" data-aria-label-pt="Filtrar por área" data-aria-label-en="Filter by area">
       <span class="fl" data-pt="filtrar por área" data-en="filter by area">filtrar por área</span><button type="button" class="chip" aria-pressed="true" data-area="all"><span data-pt="todas" data-en="all">todas</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="crm"><span data-pt="CRM &amp; Retenção" data-en="CRM &amp; Retention">CRM &amp; Retenção</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="mkt"><span data-pt="Marketing &amp; Mídia" data-en="Marketing &amp; Media">Marketing &amp; Mídia</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="prod"><span data-pt="Produto &amp; Growth" data-en="Product &amp; Growth">Produto &amp; Growth</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="strat"><span data-pt="Estratégia &amp; Planejamento" data-en="Strategy &amp; Planning">Estratégia &amp; Planejamento</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="fin"><span data-pt="Finanças &amp; Crédito" data-en="Finance &amp; Credit">Finanças &amp; Crédito</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="comp"><span data-pt="Compliance" data-en="Compliance">Compliance</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="ppl"><span data-pt="Pessoas &amp; RH" data-en="People &amp; HR">Pessoas &amp; RH</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="data"><span data-pt="Dados &amp; Governança" data-en="Data &amp; Governance">Dados &amp; Governança</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="prod_log"><span data-pt="Produto &amp; Operação" data-en="Product &amp; Operation">Produto &amp; Operação</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="prod_log"><span data-pt="Logística" data-en="Logistic">Logística</span> <i></i></button>
+    </div>
+    <div class="trilha-bar" id="trilha-bar" hidden>
+      <span><span data-pt="Mostrando a seleção para" data-en="Showing the picks for">Mostrando a seleção para</span> <b id="trilha-nome" data-pt="" data-en=""></b></span>
+      <button type="button" class="btn ghost" id="trilha-reset" data-pt="Ver todos os projetos" data-en="See all projects">Ver todos os projetos</button>
     </div>
     <div class="proj">
       <article class="pc" id="janus" data-areas="strat fin prod">
@@ -1435,7 +1565,7 @@
     </div>
     <div class="mono">
       Gabriela Gatti Rodrigues<br>
-      <span data-pt="São Paulo, Brasil · atualizado em set/2026" data-en="São Paulo, Brazil · updated Sep/2026">São Paulo, Brasil · atualizado em set/2026</span><br>
+      <span data-pt="São Paulo, Brasil · atualizado em dez/2026" data-en="São Paulo, Brazil · updated Dec/2026">São Paulo, Brasil · atualizado em dez/2026</span><br>
       <nav class="social foot-social" aria-label="Redes" data-aria-label-pt="Redes" data-aria-label-en="Social links">
         <a href="https://www.linkedin.com/in/gabriela-gatti-rodrigues" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
         <a href="https://github.com/GabiGattiRodrigues" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.23 1.88.87 2.34.67.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
@@ -1614,6 +1744,41 @@
     show('proj');
     if (history.replaceState) history.replaceState(null, '', '#' + hash);
     setTimeout(function(){ openCase(deep, true); }, 350);
+  }
+
+  /* ---------------- comece por aqui: trilhas por tipo de vaga ---------------- */
+  var tBar = document.getElementById('trilha-bar'), tNome = document.getElementById('trilha-nome');
+  function setAll(){
+    tBar.hidden = true;
+    chips.forEach(function(x){ x.setAttribute('aria-pressed', String(x.dataset.area === 'all')); });
+    cards.forEach(function(k){ k.hidden = false; });
+  }
+  function trilha(btn, openId){
+    var ids = btn.dataset.ids.split(' ');
+    closeCase();
+    show('proj');
+    chips.forEach(function(x){ x.setAttribute('aria-pressed', 'false'); });
+    cards.forEach(function(k){ k.hidden = ids.indexOf(k.id) < 0; });
+    tNome.setAttribute('data-pt', btn.dataset.namePt);
+    tNome.setAttribute('data-en', btn.dataset.nameEn);
+    tNome.innerHTML = btn.getAttribute('data-name-' + lang);
+    tBar.hidden = false;
+    if (history.replaceState) history.replaceState(null, '', '#' + (openId || 'trilha-' + btn.dataset.trilha));
+    if (openId) setTimeout(function(){ openCase(document.getElementById(openId), true); }, 350);
+  }
+  var tBtns = [].slice.call(document.querySelectorAll('[data-trilha]'));
+  tBtns.forEach(function(b){
+    b.addEventListener('click', function(e){ e.preventDefault(); trilha(b); });
+    b.closest('.trilha').querySelectorAll('[data-open]').forEach(function(a){
+      a.addEventListener('click', function(e){ e.preventDefault(); trilha(b, a.dataset.open); });
+    });
+  });
+  document.getElementById('trilha-reset').addEventListener('click', function(){ closeCase(); setAll(); if (history.replaceState) history.replaceState(null, '', '#proj'); });
+  chips.forEach(function(c){ c.addEventListener('click', function(){ tBar.hidden = true; }); });
+  tabs.forEach(function(t){ if (t.key === 'proj') t.btn.addEventListener('click', function(){ if (!tBar.hidden){ closeCase(); setAll(); } }); });
+  if (hash.indexOf('trilha-') === 0){
+    var tb = tBtns.filter(function(b){ return 'trilha-' + b.dataset.trilha === hash; })[0];
+    if (tb) trilha(tb);
   }
 
   console.log('%c> hello, fellow nerd. //  gabriela gatti rodrigues', 'color:#61E1FF;font-family:monospace;font-size:13px');
