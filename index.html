@@ -86,6 +86,20 @@
   .foot-social{margin-top:.5rem;margin-left:-.45rem}
   .foot-social a{width:34px;height:34px}
   .foot-social svg{width:18px;height:18px}
+  nav.tabs .br{font-style:normal}
+  /* celular/tablet: nome e idioma rolam com a página; só a linha das abas fica fixa */
+  @media (max-width:900px){
+    header.top{top:-46px}
+    .top-in{gap:0;padding-top:0;padding-bottom:0}
+    .brand,.top-r{height:46px}
+    nav.tabs{order:3;flex:1 0 100%;flex-wrap:nowrap;gap:.15rem;overflow-x:auto;scrollbar-width:none;padding:.3rem 0 .45rem;margin:0 -.2rem}
+    nav.tabs::-webkit-scrollbar{display:none}
+    nav.tabs button{flex:1 0 auto;padding:.5rem .55rem;font-size:.76rem;letter-spacing:0;white-space:nowrap}
+    nav.tabs button:focus-visible{outline-offset:-2px}
+    nav.tabs .br{display:none}
+  }
+  @media (max-width:380px){nav.tabs button{padding:.5rem .4rem;font-size:.72rem}}
+  @media (max-width:350px){.top-r .social{display:none}}
   /* ---------- panels ---------- */
   .panel[hidden]{display:none!important}
   .panel{padding:clamp(2.25rem,6vw,4.5rem) 0 5rem;animation:rise .35s ease both}
@@ -259,7 +273,7 @@
   .pc:hover{border-color:var(--line);transform:translateY(-2px)}
   .pc.open{border-color:var(--cyan);box-shadow:0 0 0 1px var(--cyan),0 12px 30px -16px var(--cyan);transform:none}
   .pc[hidden]{display:none}
-  @media (max-width:640px){.pc{scroll-margin-top:150px}}
+  @media (max-width:640px){.pc{scroll-margin-top:60px}}
   .pv{position:relative;display:block;aspect-ratio:1000/643;overflow:hidden;border-radius:10px 10px 0 0;border-bottom:1px solid var(--line-soft);background:#0A1430}
   .pv img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
   .pv-tag{position:absolute;left:.6rem;top:.6rem;font-family:var(--font-m);font-size:.62rem;color:var(--muted);background:rgba(6,12,28,.85);border:1px solid var(--line);padding:.12rem .45rem;border-radius:4px}
@@ -381,10 +395,10 @@
   <div class="wrap top-in">
     <div class="brand"><span class="dot"></span><span>GABRIELA GATTI</span></div>
     <nav class="tabs" role="tablist" aria-label="Seções" data-aria-label-pt="Seções" data-aria-label-en="Sections">
-      <button role="tab" id="tab-capa" aria-controls="p-capa" aria-selected="true" data-pt="[ início ]" data-en="[ home ]">[ início ]</button>
-      <button role="tab" id="tab-cv" aria-controls="p-cv" aria-selected="false" data-pt="[ currículo ]" data-en="[ résumé ]">[ currículo ]</button>
-      <button role="tab" id="tab-como" aria-controls="p-como" aria-selected="false" data-pt="[ como trabalho ]" data-en="[ how I work ]">[ como trabalho ]</button>
-      <button role="tab" id="tab-proj" aria-controls="p-proj" aria-selected="false" data-pt="[ projetos ]" data-en="[ projects ]">[ projetos ]</button>
+      <button role="tab" id="tab-capa" aria-controls="p-capa" aria-selected="true" data-pt="<i class='br'>[ </i>início<i class='br'> ]</i>" data-en="<i class='br'>[ </i>home<i class='br'> ]</i>"><i class='br'>[ </i>início<i class='br'> ]</i></button>
+      <button role="tab" id="tab-cv" aria-controls="p-cv" aria-selected="false" data-pt="<i class='br'>[ </i>currículo<i class='br'> ]</i>" data-en="<i class='br'>[ </i>résumé<i class='br'> ]</i>"><i class='br'>[ </i>currículo<i class='br'> ]</i></button>
+      <button role="tab" id="tab-como" aria-controls="p-como" aria-selected="false" data-pt="<i class='br'>[ </i>como trabalho<i class='br'> ]</i>" data-en="<i class='br'>[ </i>how I work<i class='br'> ]</i>"><i class='br'>[ </i>como trabalho<i class='br'> ]</i></button>
+      <button role="tab" id="tab-proj" aria-controls="p-proj" aria-selected="false" data-pt="<i class='br'>[ </i>projetos<i class='br'> ]</i>" data-en="<i class='br'>[ </i>projects<i class='br'> ]</i>"><i class='br'>[ </i>projetos<i class='br'> ]</i></button>
     </nav>
     <div class="top-r">
       <nav class="social" aria-label="Redes" data-aria-label-pt="Redes" data-aria-label-en="Social links">
@@ -805,7 +819,7 @@
     <p class="aviso" data-pt="<b>Se o app estiver dormindo, é só acordar.</b> Quase todos estes projetos rodam no Streamlit Cloud, que hiberna aplicativos sem acesso recente. Se você cair numa tela dizendo que o app está em hibernação, clique no botão que aparece ali — ele volta no ar em menos de um minuto. Alexandria e Argos são a exceção: páginas estáticas no GitHub Pages, sempre no ar." data-en="<b>If the app is asleep, just wake it up.</b> Most of these projects run on Streamlit Cloud, which hibernates apps without recent traffic. If you land on a screen saying the app is sleeping, click the button on it — it comes back in under a minute. Alexandria and Argos are the exception: static pages on GitHub Pages, always up."><b>Se o app estiver dormindo, é só acordar.</b> Quase todos estes projetos rodam no Streamlit Cloud, que hiberna aplicativos sem acesso recente. Se você cair numa tela dizendo que o app está em hibernação, clique no botão que aparece ali — ele volta no ar em menos de um minuto. Alexandria e Argos são a exceção: páginas estáticas no GitHub Pages, sempre no ar.</p>
 
     <div class="filters" role="group" aria-label="Filtrar por área" data-aria-label-pt="Filtrar por área" data-aria-label-en="Filter by area">
-      <span class="fl" data-pt="filtrar por área" data-en="filter by area">filtrar por área</span><button type="button" class="chip" aria-pressed="true" data-area="all"><span data-pt="todas" data-en="all">todas</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="crm"><span data-pt="CRM &amp; Retenção" data-en="CRM &amp; Retention">CRM &amp; Retenção</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="mkt"><span data-pt="Marketing &amp; Mídia" data-en="Marketing &amp; Media">Marketing &amp; Mídia</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="prod"><span data-pt="Produto &amp; Growth" data-en="Product &amp; Growth">Produto &amp; Growth</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="strat"><span data-pt="Estratégia &amp; Planejamento" data-en="Strategy &amp; Planning">Estratégia &amp; Planejamento</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="fin"><span data-pt="Finanças &amp; Crédito" data-en="Finance &amp; Credit">Finanças &amp; Crédito</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="comp"><span data-pt="Compliance" data-en="Compliance">Compliance</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="ppl"><span data-pt="Pessoas &amp; RH" data-en="People &amp; HR">Pessoas &amp; RH</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="data"><span data-pt="Dados &amp; Governança" data-en="Data &amp; Governance">Dados &amp; Governança</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="prod_log"><span data-pt="Produto &amp; Operação" data-en="Product &amp; Operation">Produto &amp; Operação</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="prod_log"><span data-pt="Logística" data-en="Logistic">Logística</span> <i></i></button>
+      <span class="fl" data-pt="filtrar por área" data-en="filter by area">filtrar por área</span><button type="button" class="chip" aria-pressed="true" data-area="all"><span data-pt="todas" data-en="all">todas</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="crm"><span data-pt="CRM &amp; Retenção" data-en="CRM &amp; Retention">CRM &amp; Retenção</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="mkt"><span data-pt="Marketing &amp; Mídia" data-en="Marketing &amp; Media">Marketing &amp; Mídia</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="fin"><span data-pt="Finanças &amp; Crédito" data-en="Finance &amp; Credit">Finanças &amp; Crédito</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="prod"><span data-pt="Produto &amp; Growth" data-en="Product &amp; Growth">Produto &amp; Growth</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="strat"><span data-pt="Estratégia &amp; Operações" data-en="Strategy &amp; Operations">Estratégia &amp; Operações</span> <i></i></button><button type="button" class="chip" aria-pressed="false" data-area="data"><span data-pt="Governança &amp; Compliance" data-en="Governance &amp; Compliance">Governança &amp; Compliance</span> <i></i></button>
     </div>
     <div class="trilha-bar" id="trilha-bar" hidden>
       <span><span data-pt="Mostrando a seleção para" data-en="Showing the picks for">Mostrando a seleção para</span> <b id="trilha-nome" data-pt="" data-en=""></b></span>
@@ -857,7 +871,7 @@
           </div>
         </div>
       </article>
-      <article class="pc" id="dashboard-inteligente" data-areas="crm mkt fin prod comp ppl">
+      <article class="pc" id="dashboard-inteligente" data-areas="crm mkt fin prod strat data">
         <a class="pv" href="https://dashboardinteligente.streamlit.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
           <img src="previews/dashboard.gif?v=tomoyo" alt="" loading="lazy" width="1000" height="643">
           <span class="pv-tag" data-pt="prévia do app" data-en="app preview">prévia do app</span>
@@ -1407,7 +1421,7 @@
           </div>
         </div>
       </article>
-      <article class="pc" id="horas" data-areas="prod_log">
+      <article class="pc" id="horas" data-areas="strat">
         <a class="pv" href="https://horas-prazo-logistica.streamlit.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
           <img src="previews/horas.gif" alt="" loading="lazy" width="1000" height="643">
           <span class="pv-tag" data-pt="prévia do app" data-en="app preview">prévia do app</span>
@@ -1452,7 +1466,7 @@
           </div>
         </div>
       </article>
-      <article class="pc" id="moiras" data-areas="fin ppl mkt">
+      <article class="pc" id="moiras" data-areas="fin mkt">
         <a class="pv" href="https://moiras-modelos-classificacao.streamlit.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
           <img src="previews/moiras.gif" alt="" loading="lazy" width="1000" height="643">
           <span class="pv-tag" data-pt="prévia do app" data-en="app preview">prévia do app</span>
@@ -1543,7 +1557,7 @@
           </div>
         </div>
       </article>
-      <article class="pc" id="argos" data-areas="data comp">
+      <article class="pc" id="argos" data-areas="data">
         <a class="pv" href="https://gabigattirodrigues.github.io/argos/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
           <img src="previews/argos.gif" alt="" loading="lazy" width="1000" height="643">
           <span class="pv-tag" data-pt="prévia da página" data-en="page preview">prévia da página</span>
