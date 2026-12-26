@@ -347,6 +347,19 @@
   .quote figcaption b{display:block;font-family:var(--font-d);font-weight:600;font-size:.95rem;color:var(--ink)}
   .quotes-foot{margin:.9rem 0 0;font-family:var(--font-m);font-size:.72rem;color:var(--muted)}
 
+  /* ---------- botão flutuante de WhatsApp ---------- */
+  .wa-float{position:fixed;z-index:40;right:calc(1.25rem + env(safe-area-inset-right,0px));bottom:calc(1.25rem + env(safe-area-inset-bottom,0px));display:flex;align-items:center;height:56px;min-width:56px;padding:0 14px;border-radius:28px;background:#25D366;color:#06281A;text-decoration:none;font-family:var(--font-d);font-weight:600;font-size:.95rem;box-shadow:0 10px 28px -8px rgba(0,0,0,.75);transition:background .15s,transform .15s}
+  .wa-float svg{width:28px;height:28px;fill:currentColor;flex:none}
+  .wa-float span{max-width:0;overflow:hidden;white-space:nowrap;opacity:0;transition:max-width .25s ease,opacity .2s,margin .25s}
+  .wa-float:focus-visible{border-radius:28px}
+  .wa-float:focus-visible span{max-width:14rem;opacity:1;margin:0 .35rem 0 .6rem}
+  @media (hover:hover){
+    .wa-float:hover{background:#3BE077;transform:translateY(-2px)}
+    .wa-float:hover span{max-width:14rem;opacity:1;margin:0 .35rem 0 .6rem}
+  }
+  @media (max-width:640px){.wa-float{right:calc(1rem + env(safe-area-inset-right,0px));bottom:calc(1rem + env(safe-area-inset-bottom,0px))}.foot{padding-bottom:5.5rem}}
+  @media print{.wa-float{display:none}}
+
   @media (prefers-reduced-motion: reduce){
     *{animation:none!important;transition:none!important}
     html{scroll-behavior:auto}
@@ -1635,6 +1648,9 @@
   </div>
 </footer>
 </div>
+
+<!-- botão flutuante: usa o mesmo script .wa dos outros botões (número montado só no clique) -->
+<a class="wa wa-float" href="#" target="_blank" rel="noopener" aria-label="Falar comigo no WhatsApp" data-aria-label-pt="Falar comigo no WhatsApp" data-aria-label-en="Message me on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35ZM12.05 21.5h-.01a9.43 9.43 0 0 1-4.8-1.32l-.35-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44a9.4 9.4 0 0 1 6.68 2.77 9.38 9.38 0 0 1 2.76 6.68c0 5.21-4.24 9.44-9.45 9.44Zm8.04-17.48A11.3 11.3 0 0 0 12.05.7C5.78.7.68 5.8.68 12.06c0 2 .52 3.96 1.52 5.68L.58 23.3l5.7-1.5a11.33 11.33 0 0 0 5.77 1.47h.01c6.26 0 11.36-5.1 11.36-11.37 0-3.03-1.18-5.89-3.33-8.03Z"/></svg><span data-pt="Fala comigo" data-en="Message me">Fala comigo</span></a>
 
 <script>
 (function(){
